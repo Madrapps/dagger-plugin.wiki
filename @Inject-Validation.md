@@ -7,7 +7,7 @@
 
 - [ ] Dagger does not support checked exceptions on @Inject constructors
 
-- [ ] @Inject is nonsense on the constructor of an abstract class
+- [x] @Inject is nonsense on the constructor of an abstract class
 
 - [ ] @Inject constructors are invalid on inner classes. Did you mean to make the class static?
 
@@ -15,7 +15,7 @@
 
 - [ ] A single binding may not declare more than one @Scope
 
-- [ ] @Inject fields may not be final
+- [x] @Inject fields may not be final
 
 - [ ] Dagger does not support injection into static fields
 - [ ] Dagger does not support injection into static methods
