@@ -4,7 +4,7 @@ The plugin is aimed to provide a complete integration of Dagger with the Intelli
 
 - [x] A tool window that displays the dependency graph
 - [ ] Show validation errors directly in the editor before Build
-  - [ ] Validation for `@Inject`
+  - [ ] [Validation for `@Inject`](https://github.com/Madrapps/dagger-plugin/wiki/@Inject-Validation)
   - [ ] Validation for `@Component`
 
 - [ ] TBD
