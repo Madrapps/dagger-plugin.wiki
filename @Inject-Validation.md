@@ -15,7 +15,7 @@
 
 - [ ] @Inject constructors are invalid on inner classes. Did you mean to make the class static?
 
-- [ ] A single binding may not declare more than one @Scope
+- [x] A single binding may not declare more than one @Scope
 
 - [ ] Methods with @Inject may not declare type parameters
 
