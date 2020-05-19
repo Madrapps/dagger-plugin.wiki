@@ -9,18 +9,11 @@
 - [x] Dagger does not support injection into static methods
 - [x] Methods with @Inject may not be abstract
 - [x] Types may only contain one @Inject constructor
-
-
-- [ ] Dagger does not support checked exceptions on @Inject constructors
-
-- [ ] @Inject constructors are invalid on inner classes. Did you mean to make the class static?
-
+- [x] Dagger does not support checked exceptions on @Inject constructors
+- [x] @Inject constructors are invalid on inner classes. Did you mean to make the class static?
 - [x] A single binding may not declare more than one @Scope
+- [x] Methods with @Inject may not declare type parameters
+- [x] Methods with @Inject may not throw checked exceptions. Please wrap your exceptions in a RuntimeException instead.
+- [x] Dagger does not support injection into private classes
 
-- [ ] Methods with @Inject may not declare type parameters
-
-- [ ] Methods with @Inject may not throw checked exceptions. Please wrap your exceptions in a RuntimeException instead.
-
-- [ ] Dagger does not support injection into private classes
-
-- [ ] Dagger does not support injection into Kotlin objects
+- [ ] ~~Dagger does not support injection into Kotlin objects~~
