@@ -6,9 +6,9 @@ The plugin is aimed to provide a complete integration of Dagger with the Intelli
 - [ ] Show validation errors directly in the editor before Build for the components:
   - [x] [`@Inject`](https://github.com/Madrapps/dagger-plugin/wiki/@Inject-Validation)
   - [ ] [`@Provides`](https://github.com/Madrapps/dagger-plugin/wiki/@Provides-Validation)
+  - [ ] [`@Binds`](https://github.com/Madrapps/dagger-plugin/wiki/@Binds-Validation)
   - [ ] `@Module`
   - [ ] `@Component`
-  - [ ] `@Binds`
   - [ ] `@BindsInstance`
 
 - [ ] TBD
