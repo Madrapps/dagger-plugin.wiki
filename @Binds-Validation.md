@@ -10,5 +10,5 @@
 
 - [ ] @Binds methods must not return framework types
 
-- [ ] @Binds methods' parameter type must be assignable to the return type
-- [ ] @Binds methods must have exactly one parameter, whose type is assignable to the return type (For this case ensure MultiBinding use case, where the parameter won't be a child of parent, like `Car` and `<Set<Vehicle>>`)
+- [ ] @Binds methods' parameter type must be assignable to the return type (For this case ensure MultiBinding use case, where the parameter won't be a child of parent, like `Car` and `<Set<Vehicle>>`)
+- [ ] @Binds methods must have exactly one parameter, whose type is assignable to the return type 
