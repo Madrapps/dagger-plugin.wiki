@@ -1,7 +1,7 @@
 - [ ] @Binds methods can only be present within a @Module or @ProducerModule
 - [ ] @Binds methods may not have type parameters
 - [ ] @Binds methods cannot be private
-- [ ] @Binds methods cannot be abstract
+- [ ] @Binds methods needs to be abstract
 - [ ] @Binds methods may only throw unchecked exceptions
 
 - [ ] @Binds methods cannot use more than one @Scope
